@@ -464,7 +464,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // --- Lógica de Base de Datos SQLite (API Cloud / Local) ---
   // En local corre en localhost:3000. Al desplegar en Glitch/Render se reemplaza por la URL pública.
-  const API_URL = 'http://localhost:3000/api';
+  const API_URL = 'https://rece.onrender.com/api';
 
   // Obtener y listar recetas guardadas en SQLite
   async function loadCustomRecipes() {
